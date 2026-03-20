@@ -1,2 +1,2 @@
-# Git
-primeiro depositório do git e githube
+# Meu Git
+Primeiro repositório do git e githube
